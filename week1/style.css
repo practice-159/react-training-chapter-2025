@@ -1,0 +1,12 @@
+img {
+  object-fit: contain;
+  max-width: 100%;
+}
+
+.top-img {
+  height: 300px;
+}
+
+.down-img {
+  height: 150px;
+}
